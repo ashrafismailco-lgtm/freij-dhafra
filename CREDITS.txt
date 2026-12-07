@@ -1,0 +1,6 @@
+فريج الظفرة / Freij Al Dhafra - credits
+Code and all drawn artwork (sprites, hero, icon): original, made for this project.
+Font: Tajawal (Boutros Fonts / Mourad Boutros), SIL Open Font License 1.1.
+QR code library: qrcode-generator v2.0.4 (Kazuhiko Arase), MIT License.
+Sounds: generated in the browser (Web Audio), no files.
+No paid or restricted assets are used.
