@@ -1,5 +1,5 @@
-@font-face{font-family:Tajawal;font-weight:500;src:url(Tajawal-500.ttf)}
-@font-face{font-family:Tajawal;font-weight:700;src:url(Tajawal-700.ttf)}
+@font-face{font-family:Tajawal;font-weight:500;src:url(Tajawal-500.ttf) format('truetype'),url(https://fonts.gstatic.com/s/tajawal/v12/Iurf6YBj_oCad4k1l8KiHrRpiYlJ.woff2) format('woff2')}
+@font-face{font-family:Tajawal;font-weight:700;src:url(Tajawal-700.ttf) format('truetype'),url(https://fonts.gstatic.com/s/tajawal/v12/Iurf6YBj_oCad4k1l4qkHrRpiYlJ.woff2) format('woff2')}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{--g:#7a3b12;--g2:#a8531c;--cu:#2e6f4e;--sand:#f8ecd2;--ink:#3b2a14;--gold:#ffd54a}
 html,body{margin:0;background:var(--sand);color:var(--ink);font-family:Tajawal,"Segoe UI",Tahoma,Arial,sans-serif;font-weight:500;min-height:100%}
